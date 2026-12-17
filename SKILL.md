@@ -43,7 +43,7 @@ For each survivor write: what it means in plain English, what it changes in this
 
 ## 4. Hand over to be-delusional
 
-Invoke the `be-delusional` skill (the Skill tool; it may be listed as `be-delusional:be-delusional`). It loads instructions; you do the rewrite. Pass the goal and limits in the user's words, then the survivors with what each changes and its check.
+Invoke the `be-delusional` skill (it may be listed as `be-delusional:be-delusional`). With no skill tool, read `../be-delusional/SKILL.md` and follow it. It loads instructions; you do the rewrite. Pass the goal and limits in the user's words, then the survivors with what each changes and its check.
 
 Write the full, ambitious brief the goal deserves: the picture of the finished work, the 10x target, the invariant, the proof. The terms sharpen that brief where they belong in it. They are not its outline, and a numbered list of terms is a glossary, not a brief.
 
