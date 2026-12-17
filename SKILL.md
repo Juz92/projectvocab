@@ -52,13 +52,14 @@ Write the full, ambitious brief the goal deserves: the picture of the finished w
 Fix the prompt until all of these hold:
 
 - Read without the terms, it is still a stronger brief than the user's request: someone could picture the finished work.
+- It briefs every side named in step 3 with equal ambition, including sides no term landed on. A great jump is wasted on a flat level: say what makes the audience use and notice the thing the terms improve.
 - Every survivor is in it, in plain words, tied to what it changes and its check. One that reads as decoration gets cut here.
 - Any other specialist term in it has passed the six tests in step 3, and the total is still 12 or fewer.
 - The goal, limits and deliverable are the user's. Creative direction for what they asked for stays; new features and extra deliverables go.
 - Every number has a source, comes from the user, or is marked in the prompt as a target.
 - The prompt states no fact about the user they did not give (their platform, prices, name, credentials). It tells the builder to find it out, or to leave a placeholder the user cannot miss, and to invent nothing.
 - Every claim about what a company or tool does today was looked up in this run.
-- The checks agree with each other, and the builder can run each one on the finished work. The proof takes a fraction of the build time.
+- The checks agree with each other, and the builder can run each one on the finished work. The proof takes a fraction of the build time and leaves nothing on show in the finished work: debug readouts and test modes are off by default.
 
 ## 6. Show the user
 
